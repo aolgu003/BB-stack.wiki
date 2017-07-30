@@ -1,0 +1,3 @@
+7-30
+
+I just finished my first attempt at adding a sensor to the stack. I added unit tests by mocking a Hardware Abstraction Library for I2C communication, however, I get the feeling that the way I was using the mocks required the tests to contain too much knowledge of the imu member implemntations. For example, when I made a change to my calibration implementation I broke one of my unit tests because it I removed a few calls to a register reading function.
